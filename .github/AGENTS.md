@@ -35,6 +35,7 @@ GitHub configuration: CI/CD, repo settings, Renovate.
 ## Conventions
 
 - Secrets: `${{ secrets.* }}` only
+- Agent model: `fro-bot.yaml` picks it with one expression by kind of work, `FRO_BOT_MODEL_REVIEW` for pull request events and `FRO_BOT_MODEL_ACT` for every other event. The two conditions are complements, and each tier falls back to `FRO_BOT_MODEL` inside its own condition, so an unset tier never borrows the other tier's model
 - Caching: pnpm store via `setup-pnpm`
 - Artifacts: Upload test reports
 

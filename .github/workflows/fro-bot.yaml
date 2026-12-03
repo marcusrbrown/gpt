@@ -604,7 +604,27 @@ jobs:
           # tests/ is added for the e2e, accessibility, visual and performance
           # suites. .github, scripts, package.json and lockfiles stay denied.
           brokered-push-extra-paths: tests
-          model: ${{ vars.FRO_BOT_MODEL }}
+          # Model tier by kind of work. The two conditions are exact
+          # complements, so one tier applies per run, and each tier falls back
+          # to FRO_BOT_MODEL inside its own condition: an unset tier variable
+          # never hands the choice to the other tier. The trailing
+          # FRO_BOT_MODEL only keeps an empty result from rendering as `false`.
+          #   Review: pull_request, pull_request_review_comment, and
+          #           issue_comment on a pull request.
+          #   Act:    every other event (schedule, workflow_dispatch, issues,
+          #           discussion_comment, issue_comment on an issue).
+          model: >-
+            ${{
+              (github.event_name == 'pull_request'
+                || github.event_name == 'pull_request_review_comment'
+                || (github.event_name == 'issue_comment' && github.event.issue.pull_request != null))
+              && (vars.FRO_BOT_MODEL_REVIEW || vars.FRO_BOT_MODEL)
+              || !(github.event_name == 'pull_request'
+                || github.event_name == 'pull_request_review_comment'
+                || (github.event_name == 'issue_comment' && github.event.issue.pull_request != null))
+              && (vars.FRO_BOT_MODEL_ACT || vars.FRO_BOT_MODEL)
+              || vars.FRO_BOT_MODEL
+            }}
           # The daily pass must deliver fixes as PRs; under `working-dir` the
           # agent cannot push or open PRs, so its edits would be discarded.
           output-mode: >-
