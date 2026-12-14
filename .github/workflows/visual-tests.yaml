@@ -155,7 +155,7 @@ jobs:
       # Create a pull request when triggered from the main branch
       - name: Create pull request
         id: create-pr
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         if: github.ref == 'refs/heads/main'
         with:
           assignees: marcusrbrown
