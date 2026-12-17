@@ -104,10 +104,10 @@ importers:
         version: 4.14.1(playwright-core@1.66.0)
       '@bfra.me/eslint-config':
         specifier: 0.54.1
-        version: 0.54.1(9464b5636ebb4cef75f2dc24dec83093)
+        version: 0.54.1(357cd6260ef2097d77d2ccde75d9f6e1)
       '@bfra.me/prettier-config':
         specifier: 0.16.14
-        version: 0.16.14(prettier@3.10.2)
+        version: 0.16.14(prettier@3.10.3)
       '@bfra.me/tsconfig':
         specifier: 0.13.2
         version: 0.13.2
@@ -167,7 +167,7 @@ importers:
         version: 10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
       eslint-plugin-prettier:
         specifier: 5.5.7
-        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.2)
+        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.3)
       eslint-plugin-react-hooks:
         specifier: 7.1.1
         version: 7.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
@@ -193,8 +193,8 @@ importers:
         specifier: 4.0.0
         version: 4.0.0(lighthouse@13.8.0(supports-color@7.2.0))(playwright-core@1.66.0)
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       simple-git-hooks:
         specifier: 2.14.0
         version: 2.14.0
@@ -4502,8 +4502,8 @@ packages:
     resolution: {integrity: sha512-SxToR7P8Y2lWmv/kTzVLC1t/GDI2WGjMwNhLLE9qtH8Q13C+aEmuRlzDst4Up4s0Wc8sF2M+J57iB3cMLqftfg==}
     engines: {node: '>=6.0.0'}
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -5489,7 +5489,7 @@ snapshots:
     dependencies:
       is-in-ci: 2.0.0
 
-  '@bfra.me/eslint-config@0.54.1(9464b5636ebb4cef75f2dc24dec83093)':
+  '@bfra.me/eslint-config@0.54.1(357cd6260ef2097d77d2ccde75d9f6e1)':
     dependencies:
       '@bfra.me/es': 0.1.0
       '@eslint-community/eslint-plugin-eslint-comments': 4.8.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
@@ -5521,7 +5521,7 @@ snapshots:
       '@eslint-react/eslint-plugin': 2.13.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       '@vitest/eslint-plugin': 1.6.28(@typescript-eslint/eslint-plugin@8.72.2(@typescript-eslint/parser@8.72.2(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)(vitest@5.1.2)
       eslint-config-prettier: 10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
-      eslint-plugin-prettier: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.2)
+      eslint-plugin-prettier: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.3)
       eslint-plugin-react-hooks: 7.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-react-refresh: 0.5.8(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
     transitivePeerDependencies:
@@ -5535,9 +5535,9 @@ snapshots:
       - ts-declaration-location
       - typescript
 
-  '@bfra.me/prettier-config@0.16.14(prettier@3.10.2)':
+  '@bfra.me/prettier-config@0.16.14(prettier@3.10.3)':
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
 
   '@bfra.me/tsconfig@0.13.2': {}
 
@@ -9579,10 +9579,10 @@ snapshots:
       - supports-color
       - typescript
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.2):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.3):
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@7.2.0)
-      prettier: 3.10.2
+      prettier: 3.10.3
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
@@ -10970,7 +10970,7 @@ snapshots:
     dependencies:
       fast-diff: 1.3.0
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   pretty-format@27.5.1:
     dependencies:
