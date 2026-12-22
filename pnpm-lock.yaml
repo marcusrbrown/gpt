@@ -184,14 +184,14 @@ importers:
         specifier: 29.1.1
         version: 29.1.1
       lighthouse:
-        specifier: 13.9.0
-        version: 13.9.0(supports-color@7.2.0)
+        specifier: 13.9.1
+        version: 13.9.1(supports-color@7.2.0)
       lint-staged:
         specifier: 16.4.0
         version: 16.4.0
       playwright-lighthouse:
         specifier: 4.0.0
-        version: 4.0.0(lighthouse@13.9.0(supports-color@7.2.0))(playwright-core@1.66.1)
+        version: 4.0.0(lighthouse@13.9.1(supports-color@7.2.0))(playwright-core@1.66.1)
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -3963,8 +3963,8 @@ packages:
   lighthouse-stack-packs@1.12.3:
     resolution: {integrity: sha512-d8IsOpE83kbANgnM+Tp8+x6HcMpX9o2ITBiUERssgzAIFdZCQzs/f4k6D0DLQTE59enml9mbAOU52Wu35exWtg==}
 
-  lighthouse@13.9.0:
-    resolution: {integrity: sha512-bMa67zk4q9L+ScKTtCtsIS4WyCkXgmN301fmzcnxajqSAQGhTXs6qvv3fEu2gfcHGqJxk6+NJsPdDxAJrYfiEA==}
+  lighthouse@13.9.1:
+    resolution: {integrity: sha512-cEGMFiVFQeiSaqTgvt1zRTyqzU8hnbo6tsxBvrCW8ZxEHkieH9EuEvWrbkU/d51aYYJNcj8SfaI67/cGeF1s0A==}
     engines: {node: '>=22.19'}
     hasBin: true
 
@@ -10264,7 +10264,7 @@ snapshots:
 
   lighthouse-stack-packs@1.12.3: {}
 
-  lighthouse@13.9.0(supports-color@7.2.0):
+  lighthouse@13.9.1(supports-color@7.2.0):
     dependencies:
       '@paulirish/trace_engine': 0.0.72
       axe-core: 4.14.1
@@ -10938,10 +10938,10 @@ snapshots:
 
   playwright-core@1.66.1: {}
 
-  playwright-lighthouse@4.0.0(lighthouse@13.9.0(supports-color@7.2.0))(playwright-core@1.66.1):
+  playwright-lighthouse@4.0.0(lighthouse@13.9.1(supports-color@7.2.0))(playwright-core@1.66.1):
     dependencies:
       chalk: 4.1.2
-      lighthouse: 13.9.0(supports-color@7.2.0)
+      lighthouse: 13.9.1(supports-color@7.2.0)
       ua-parser-js: 1.0.41
     optionalDependencies:
       playwright-core: 1.66.1
